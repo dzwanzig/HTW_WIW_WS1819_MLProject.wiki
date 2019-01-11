@@ -176,3 +176,11 @@ https://mapr.com/blog/predictive-maintenance-success-with-ai-ml/
 https://www.researchgate.net/publication/277723565_Machine_Learning_for_Predictive_Maintenance_A_Multiple_Classifier_Approach
 https://www.infoq.com/articles/machine-learning-techniques-predictive-maintenance
 https://medium.com/bigdatarepublic/machine-learning-for-predictive-maintenance-where-to-start-5f3b7586acfb
+https://data-science-blog.com/blog/2017/12/20/maschinelles-lernen-klassifikation-vs-regression/
+https://www.datascience.com/blog/regression-and-classification-machine-learning-algorithms
+https://towardsdatascience.com/k-nearest-neighbours-introduction-to-machine-learning-algorithms-18e7ce3d802a
+https://www.analyticsvidhya.com/blog/2018/03/introduction-k-neighbours-algorithm-clustering/
+https://machinelearningmastery.com/arima-for-time-series-forecasting-with-python/
+https://www.sas.com/en_ie/insights/articles/analytics/a-guide-to-predictive-analytics-and-machine-learning.html
+https://www.dataquest.io/blog/top-10-machine-learning-algorithms-for-beginners/https://www.bmc.com/blogs/machine-learning-algorithms/
+https://www.datascience.com/blog/regression-and-classification-machine-learning-algorithms
